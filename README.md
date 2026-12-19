@@ -43,7 +43,7 @@
 
 <div align="center">
 
-### ☁️ Cloud Platforms & Infrastructure
+### ☁️ Cloud Platforms & Infrastructuree
 
 <p>
 <img src="https://skillicons.dev/icons?i=aws" height="50" alt="AWS" title="Amazon Web Services"/>
